@@ -1,3 +1,5 @@
+Dexter, an EFI Boot Manager based on rEFInd, but light-weight, and less bloat.
+================================================
 Brief Installation Instructions (Binary Package)
 ================================================
 
